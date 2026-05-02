@@ -1,18 +1,40 @@
 ---
 name: robotics-testing
-description: "Robotics testing guidance for Codex when writing or reviewing unit tests, ROS node integration tests, launch_testing tests, simulation tests, hardware-in-the-loop checks, mock hardware, deterministic replay, CI pipelines, flaky ROS tests, perception tests, planning tests, and controller tests. Trigger phrases include test ROS node, launch_testing, pytest with ROS, GTest robotics, mock hardware, simulation testing, CI for robotics, flaky ROS test, trajectory golden file, and deterministic replay. Do not use for non-robotics tests unless the problem involves robot-specific timing, hardware, simulation, or middleware behavior."
+description: "Use for robotics tests involving ROS nodes, launch_testing, pytest, GTest, simulation, hardware mocks, deterministic replay, CI, flaky timing, perception, planning, or controller validation. Trigger on robot test design or implementation. Do not use for generic non-robotics tests unless timing, hardware, simulation, or middleware behavior matters."
 ---
 
 # Robotics Testing
 
-Use this skill when the user task matches the description. Start with the workflow below, then open only the reference files needed for the concrete task. The upstream source repositories remain as submodules; this converted skill is the Codex-facing entrypoint.
+Use this skill when the user task matches the description. Open only the references needed for the concrete task; they preserve upstream ROS and robotics guidance while this file defines the Codex-facing playbook.
+
+## When to Use
+
+- Designing or implementing tests for ROS/robotics behavior.
+- Debugging flaky tests caused by timing, middleware, hardware, or simulation.
+
+## Inputs to Confirm
+
+- Behavior under test and desired confidence level.
+- Available hardware, simulator, bags, fixtures, or mocks.
+- Existing test framework and CI command.
 
 ## Workflow
 
-1. Classify the target behavior into pure domain, node integration, launch/system, simulation, hardware-in-the-loop, or regression replay.
-2. Prefer deterministic synchronization over arbitrary sleeps in ROS tests.
-3. Mock hardware and isolate domain logic for fast tests; reserve full ROS launch tests for communication and lifecycle behavior.
-4. After code changes, run the project-specific test command requested by the repo and summarize pass/fail results.
+- Classify the test as domain, node integration, launch/system, simulation, HIL, or replay.
+- Prefer deterministic synchronization over arbitrary sleeps.
+- Mock hardware for fast CI and reserve launch tests for communication/lifecycle behavior.
+- Report the verification command and observed result.
+
+## Expected Output
+
+- Test strategy or focused test changes.
+- Build/test commands and expected pass criteria.
+
+## Final Checks
+
+- Tests do not depend on unbounded sleeps.
+- Hardware dependencies are mocked or explicitly marked.
+- ROS graph and lifecycle assumptions are verified.
 
 ## References
 

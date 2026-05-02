@@ -1,18 +1,40 @@
 ---
 name: ros2-clean-architecture
-description: "Clean Architecture guidance for Codex when creating ROS2 nodes, launch files, messaging adapters, service/action adapters, lifecycle nodes, TF2 adapters, diagnostics, and rosbag utilities with domain logic isolated from ROS2 infrastructure. Trigger phrases include clean architecture ROS2, domain layer, infrastructure layer, dependency injection, ROS2 node creation, lifecycle architecture, TF2 adapter, diagnostics updater, and rosbag2 wrapper. Do not use for quick one-off scripts or projects that should follow existing non-layered architecture."
+description: "Use for ROS2 systems that must separate domain, application, and infrastructure layers while implementing nodes, adapters, launch, messaging, services, actions, lifecycle, TF2, diagnostics, or rosbag utilities. Trigger on Clean Architecture or dependency-boundary requests. Do not use for quick ROS2 fixes or existing non-layered codebases unless refactoring is requested."
 ---
 
 # ROS2 Clean Architecture
 
-Use this skill when the user task matches the description. Start with the workflow below, then open only the reference files needed for the concrete task. The upstream source repositories remain as submodules; this converted skill is the Codex-facing entrypoint.
+Use this skill when the user task matches the description. Open only the references needed for the concrete task; they preserve upstream ROS and robotics guidance while this file defines the Codex-facing playbook.
+
+## When to Use
+
+- Designing or refactoring ROS2 code around domain/application/infrastructure layers.
+- Creating ROS2 adapters that keep domain logic free of ROS2 imports or includes.
+
+## Inputs to Confirm
+
+- Desired architecture boundary and current package structure.
+- Target artifact: node, launch/config, message adapter, service/action, lifecycle, TF2, diagnostics, or bag utility.
+- Language and test strategy.
 
 ## Workflow
 
-1. Preserve the dependency rule: domain has no ROS2 dependency, application orchestrates use cases, infrastructure implements ROS2 adapters.
-2. Choose the narrow reference matching the requested artifact: node, launch/config, messaging, service/action, lifecycle, TF2, diagnostics, or bag utility.
-3. Keep generated templates minimal and adapt names, packages, QoS, and interfaces to the user project instead of copying placeholders verbatim.
-4. Verify architecture by checking imports/includes and tests: domain tests should run without sourcing a ROS workspace.
+- Preserve the dependency rule: domain has no ROS2 dependency.
+- Choose the reference matching the artifact being built.
+- Adapt templates to project names, QoS, interfaces, and existing style.
+- Verify imports/includes and tests prove the domain layer remains ROS-free.
+
+## Expected Output
+
+- Layered design, code structure, or implementation guidance.
+- Explicit checks for dependency direction and test placement.
+
+## Final Checks
+
+- Domain tests can run without sourcing a ROS workspace.
+- Infrastructure implements domain/application interfaces instead of leaking ROS2 types inward.
+- Templates are customized and no placeholders remain.
 
 ## References
 

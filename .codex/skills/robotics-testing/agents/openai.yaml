@@ -1,4 +1,4 @@
 interface:
   display_name: "Robotics Testing"
-  short_description: "Test robotics software with unit, integration, simulation, launch, and hardware-aware strategies."
-  default_prompt: "Use $robotics-testing to handle this ROS/robotics task with the converted Codex skill references."
+  short_description: "Test robotics software with unit, integration, simulation, launch, and hardware-aware checks."
+  default_prompt: "Use $robotics-testing to handle this ROS/robotics task with the converted Codex skill playbook."

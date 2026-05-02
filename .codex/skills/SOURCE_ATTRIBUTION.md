@@ -16,4 +16,5 @@ This repository keeps upstream source repositories as Git submodules and also pr
 - Converted skills use Codex-compatible frontmatter with only `name` and `description`.
 - Long-form source material is preserved in `references/` files so Codex can progressively load only the relevant details.
 - Source paths that referred to Claude-specific project folders were rewritten to generic Codex skill references or AGENTS-style terminology.
+- The operations material is split into `robot-bringup`, `docker-ros2-development`, and `ros2-web-integration` so each skill stays focused and composable.
 - No production dependencies are required for these converted skills.

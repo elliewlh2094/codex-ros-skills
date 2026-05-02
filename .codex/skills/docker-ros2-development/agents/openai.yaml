@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docker ROS2 Development"
+  short_description: "Develop and deploy ROS2 workspaces with Docker, Compose, DDS networking, GPU, GUI, and devices."
+  default_prompt: "Use $docker-ros2-development to handle this ROS/robotics task with the converted Codex skill playbook."

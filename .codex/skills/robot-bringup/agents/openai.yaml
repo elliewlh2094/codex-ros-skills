@@ -1,0 +1,4 @@
+interface:
+  display_name: "Robot Bringup"
+  short_description: "Run robot stacks on boot with launch layering, systemd, udev, health checks, and logs."
+  default_prompt: "Use $robot-bringup to handle this ROS/robotics task with the converted Codex skill playbook."

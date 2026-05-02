@@ -1,4 +1,4 @@
 interface:
   display_name: "Robotics Security"
-  short_description: "Harden ROS2 and robot systems across DDS, networks, credentials, containers, and safety boundaries."
-  default_prompt: "Use $robotics-security to handle this ROS/robotics task with the converted Codex skill references."
+  short_description: "Harden ROS2 and robot systems across DDS, networks, credentials, and safety boundaries."
+  default_prompt: "Use $robotics-security to handle this ROS/robotics task with the converted Codex skill playbook."

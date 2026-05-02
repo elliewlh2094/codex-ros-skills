@@ -9,7 +9,9 @@
 ```text
 $ros2-development 幫我檢查這個 ROS2 package 的 launch file 和 package.xml
 $robotics-testing 幫我替這個 lifecycle node 補 integration test
-$robotics-operations 幫我規劃 robot bringup 的 systemd service
+$robot-bringup 幫我規劃 robot bringup 的 systemd service
+$docker-ros2-development 幫我檢查 ROS2 container 的 DDS discovery 設定
+$ros2-web-integration 幫我設計 robot dashboard 的 WebSocket bridge
 ```
 
 Codex 也可能依照任務內容自動選用符合 description 的 skill。每個 skill 的入口是 `.codex/skills/<skill-name>/SKILL.md`；較長的範例、規則與最佳實務會放在同一個 skill 目錄下的 `references/`。
@@ -24,7 +26,9 @@ Codex 也可能依照任務內容自動選用符合 description 的 skill。每�
 | `$robotics-testing` | 撰寫或檢查 ROS/robotics 的 unit test、integration test、launch_testing、simulation test、mock hardware 或 CI。 | 提供 robotics testing pyramid、ROS node integration test、硬體 mock、模擬測試、deterministic replay 與避免 flaky test 的做法。 |
 | `$robotics-security` | 處理 SROS2、DDS security、網路分段、憑證、secret、robot hardening、container hardening 或 cyber-physical safety。 | 從機器人安全邊界出發，涵蓋 DDS 加密與存取控制、憑證管理、網路隔離、防火牆、最小權限與安全控制器隔離。 |
 | `$robotics-perception` | 處理 camera、LiDAR、depth sensor、IMU、calibration、OpenCV、Open3D、PCL、point cloud、TF frame 或 sensor synchronization。 | 聚焦 robotics perception pipeline，包含感測器設定、校正、座標框架、點雲處理、多感測器同步、latency budget 與 recorded bag 除錯。 |
-| `$robotics-operations` | 規劃 robot bringup、systemd、udev、Docker ROS2、GPU/USB passthrough、DDS container networking、robot dashboard 或 web bridge。 | 面向實機部署與長時間運行，包含啟動順序、layered launch、health check、log、Docker/devcontainer、GUI forwarding、rosbridge、FastAPI/WebSocket/WebRTC。 |
+| `$robot-bringup` | 規劃 robot bringup、systemd、udev、啟動順序、health check、watchdog、log 或長時間運行的 ROS2 stack。 | 面向實機開機與服務監督，包含 layered launch、workspace sourcing、穩定裝置命名、restart policy、shutdown 與 log 管理。 |
+| `$docker-ros2-development` | 處理 Dockerfile、docker-compose、devcontainer、DDS container networking、GPU/USB passthrough、X11/Wayland 或 ROS2 CI image。 | 聚焦 ROS2 container 開發與部署，包含 dev/deploy image 區分、shared memory、網路模式、build cache、volume 與裝置存取。 |
+| `$ros2-web-integration` | 建立 robot dashboard、REST API、FastAPI/Flask bridge、WebSocket telemetry、rosbridge、WebRTC、browser control 或 CORS/auth。 | 聚焦 web-to-ROS2 橋接，包含 telemetry/control/media path 分離、rate limiting、backpressure、auth 與 ROS executor/async web framework 協作。 |
 | `$ros1-development` | 維護 ROS1/catkin/rospy/roscpp/roslaunch 系統，或處理 ROS1 到 ROS2 migration/bridge。 | ROS1 開發與維護參考，包含 catkin workspace、tf、actionlib、dynamic_reconfigure、nodelet、pluginlib 與遷移到 ROS2 的差異檢查。 |
 
 ## 來源與授權

@@ -1,18 +1,40 @@
 ---
 name: ros1-development
-description: "ROS1 development guidance for Codex when building or maintaining ROS1 packages, catkin workspaces, rospy, roscpp, roslaunch, roscore, rostopic, tf, actionlib, dynamic_reconfigure, nodelets, pluginlib, message types, services, and ROS1 to ROS2 migration or bridge work. Trigger phrases include ROS1, catkin, rospy, roscpp, roslaunch, roscore, rostopic, actionlib, nodelet, dynamic reconfigure, pluginlib, ros1 bridge, and migrate ROS1 to ROS2. Do not use for ROS2-only development unless the task explicitly compares or migrates from ROS1."
+description: "Use for ROS1 work involving catkin, rospy, roscpp, roslaunch, roscore, rostopic, tf, actionlib, dynamic_reconfigure, nodelets, pluginlib, messages, services, bridges, or ROS1-to-ROS2 migration. Trigger on ROS1 maintenance or migration tasks. Do not use for ROS2-only development unless comparing or migrating from ROS1."
 ---
 
 # ROS1 Development
 
-Use this skill when the user task matches the description. Start with the workflow below, then open only the reference files needed for the concrete task. The upstream source repositories remain as submodules; this converted skill is the Codex-facing entrypoint.
+Use this skill when the user task matches the description. Open only the references needed for the concrete task; they preserve upstream ROS and robotics guidance while this file defines the Codex-facing playbook.
+
+## When to Use
+
+- Maintaining or extending ROS1 packages.
+- Planning migration from ROS1 to ROS2 or bridge-based interoperability.
+
+## Inputs to Confirm
+
+- ROS1 distribution, package type, and workspace layout.
+- Whether the goal is maintenance, new ROS1 code, bridge work, or migration.
+- Relevant launch files, messages, services, and runtime errors.
 
 ## Workflow
 
-1. Confirm whether the task is legacy maintenance, new ROS1 code, or ROS1 to ROS2 migration.
-2. Use ROS1-native patterns for catkin, launch XML, tf/actionlib, nodelets, and dynamic reconfigure when maintaining existing systems.
-3. When migrating, identify API, build-system, launch, parameter, QoS, and lifecycle differences before editing.
-4. If the user switches to ROS2 implementation details, hand off to the ROS2 development skill.
+- Confirm whether the task is maintenance, new ROS1 code, or migration.
+- Use ROS1-native patterns for catkin, launch XML, tf/actionlib, nodelets, and dynamic reconfigure.
+- For migration, identify build, launch, parameter, QoS, lifecycle, and API differences.
+- Hand off to ROS2 development when the implementation becomes ROS2-only.
+
+## Expected Output
+
+- ROS1 implementation, debugging, or migration guidance.
+- Commands and compatibility risks when applicable.
+
+## Final Checks
+
+- Catkin dependencies and launch assumptions are explicit.
+- Migration guidance distinguishes ROS1 behavior from ROS2 behavior.
+- Bridge requirements are stated when relevant.
 
 ## References
 

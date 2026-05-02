@@ -1,4 +1,4 @@
 interface:
   display_name: "Robotics Software Architecture"
-  short_description: "Design robust robotics modules, behavior systems, safety patterns, and interfaces."
-  default_prompt: "Use $robotics-software-architecture to handle this ROS/robotics task with the converted Codex skill references."
+  short_description: "Design robot modules, behavior systems, HALs, safety patterns, and interfaces."
+  default_prompt: "Use $robotics-software-architecture to handle this ROS/robotics task with the converted Codex skill playbook."

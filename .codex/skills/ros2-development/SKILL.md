@@ -1,18 +1,40 @@
 ---
 name: ros2-development
-description: "ROS2 development guidance for Codex when building or debugging ROS2 packages, nodes, launch files, QoS, DDS, parameters, messages, services, actions, colcon, ament, and production-ready ROS2 middleware. Trigger phrases include ros2, rclpy, rclcpp, colcon, launch, QoS, DDS, package.xml, CMakeLists.txt, rosdep, lifecycle node, and custom messages. Do not use for ROS1-only work, web integration, security-only hardening, or pure non-robotics software tasks."
+description: "Use for ROS2 package, node, launch, QoS, DDS, parameter, interface, colcon, ament, package.xml, and CMakeLists work. Trigger on ROS2 mechanics or build/debug tasks. Do not use for ROS1-only work, Clean Architecture layering, deployment operations, or robotics topics without ROS2 middleware details."
 ---
 
 # ROS2 Development
 
-Use this skill when the user task matches the description. Start with the workflow below, then open only the reference files needed for the concrete task. The upstream source repositories remain as submodules; this converted skill is the Codex-facing entrypoint.
+Use this skill when the user task matches the description. Open only the references needed for the concrete task; they preserve upstream ROS and robotics guidance while this file defines the Codex-facing playbook.
+
+## When to Use
+
+- Building or debugging ROS2 packages, nodes, launch files, messages, services, actions, QoS, DDS, colcon, ament, package.xml, or CMakeLists.txt.
+- Investigating ROS2 communication, build, parameter, workspace, or middleware issues.
+
+## Inputs to Confirm
+
+- ROS2 distribution, language, and package type.
+- Target files or error output.
+- Runtime context: simulation, robot hardware, container, or CI.
 
 ## Workflow
 
-1. Identify the ROS2 distribution, language, package type, and runtime target before editing code.
-2. Apply engineering defaults first: single-responsibility nodes, application logic outside node glue, YAML config files, semantic interfaces, ROS logger usage, and integration tests for communication behavior.
-3. Use the ROS2 development reference for package layout, QoS, lifecycle, launch, actions, DDS, build files, and debugging commands.
-4. When the user is implementing a focused subsystem that has its own skill, prefer the narrower skill listed below.
+- Identify the concrete ROS2 mechanism involved before opening references.
+- Apply single-responsibility nodes, semantic interfaces, YAML configs, ROS logging, and explicit dependencies.
+- Use the focused reference for package layout, QoS, lifecycle, launch, actions, DDS, build files, or debugging commands.
+- Hand off to a narrower related skill when the task is primarily architecture, testing, security, perception, or deployment.
+
+## Expected Output
+
+- Concrete code or configuration guidance scoped to the ROS2 mechanism.
+- Commands to build, test, or inspect the ROS2 workspace when applicable.
+
+## Final Checks
+
+- Dependencies are declared at package level.
+- Launch/config choices do not hardcode operator-tunable parameters unnecessarily.
+- Relevant ROS2 build or test command is identified.
 
 ## References
 
@@ -26,7 +48,7 @@ Use this skill when the user task matches the description. Start with the workfl
 
 ## Related Skills
 
-`$ros2-clean-architecture`, `$robotics-testing`, `$robotics-security`, `$robotics-operations`, `$robotics-perception`
+`$ros2-clean-architecture`, `$robotics-testing`, `$robotics-security`, `$robotics-perception`, `$robot-bringup`, `$docker-ros2-development`, `$ros2-web-integration`
 
 ## Attribution
 

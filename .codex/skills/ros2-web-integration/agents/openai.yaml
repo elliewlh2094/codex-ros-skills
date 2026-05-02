@@ -1,0 +1,4 @@
+interface:
+  display_name: "ROS2 Web Integration"
+  short_description: "Connect ROS2 systems to dashboards, REST APIs, WebSockets, rosbridge, and WebRTC."
+  default_prompt: "Use $ros2-web-integration to handle this ROS/robotics task with the converted Codex skill playbook."

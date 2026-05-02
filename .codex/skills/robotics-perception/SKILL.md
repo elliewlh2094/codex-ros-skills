@@ -1,23 +1,44 @@
 ---
 name: robotics-perception
-description: "Robotics perception guidance for Codex when working with cameras, LiDAR, depth sensors, IMUs, calibration, OpenCV, Open3D, PCL, RealSense, ZED, OAK-D, AprilTags, ArUco, stereo vision, RGBD, point clouds, ICP, TF frames, sensor synchronization, perception latency, and robot vision deployment. Trigger phrases include robot perception, camera calibration, point cloud, LiDAR, RGBD, OpenCV robotics, Open3D, PCL, RealSense, AprilTag, hand-eye calibration, sensor fusion, and perception pipeline. Do not use for generic image processing outside a robotics context."
+description: "Use for robotics perception tasks involving cameras, LiDAR, depth sensors, IMUs, calibration, OpenCV, Open3D, PCL, point clouds, ICP, TF frames, sensor synchronization, latency, and vision deployment. Trigger on robot perception or sensor pipeline work. Do not use for generic image processing outside a robotics context."
 ---
 
 # Robotics Perception
 
-Use this skill when the user task matches the description. Start with the workflow below, then open only the reference files needed for the concrete task. The upstream source repositories remain as submodules; this converted skill is the Codex-facing entrypoint.
+Use this skill when the user task matches the description. Open only the references needed for the concrete task; they preserve upstream ROS and robotics guidance while this file defines the Codex-facing playbook.
+
+## When to Use
+
+- Building or debugging robot sensor and perception pipelines.
+- Working on calibration, TF frames, point clouds, detection, segmentation, or sensor synchronization.
+
+## Inputs to Confirm
+
+- Sensor type, data rate, frames, timestamps, and calibration state.
+- Latency budget and deployment target.
+- Available bags, logs, images, point clouds, or ground truth.
 
 ## Workflow
 
-1. Clarify sensor type, coordinate frames, timing source, calibration state, throughput, and latency budget before changing code.
-2. Keep perception outputs semantically meaningful and frame-aware; avoid leaking sensor-specific details into planning/control layers.
-3. Use deterministic replay or recorded bags for debugging whenever possible.
-4. For ROS2 transport, pair with ROS2 development references on QoS, TF2, messages, and launch configuration.
+- Clarify sensor, frame, timing, calibration, throughput, and latency constraints.
+- Keep outputs semantic, timestamped, and frame-aware.
+- Use recorded bags or deterministic replay for debugging when possible.
+- Use ROS2 development references for QoS, TF2, messages, and launch details.
+
+## Expected Output
+
+- Perception implementation or debugging guidance.
+- Frame, calibration, synchronization, and replay checks.
+
+## Final Checks
+
+- Frame IDs and timestamps are consistent.
+- Calibration assumptions are explicit.
+- Pipeline latency and data loss risks are considered.
 
 ## References
 
 - [robot-perception-reference.md](references/robot-perception-reference.md)
-- [robot-specific-standards.md](references/robot-specific-standards.md)
 
 ## Related Skills
 

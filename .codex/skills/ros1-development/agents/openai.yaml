@@ -1,4 +1,4 @@
 interface:
   display_name: "ROS1 Development"
   short_description: "Maintain ROS1 systems and plan ROS1 to ROS2 migration work."
-  default_prompt: "Use $ros1-development to handle this ROS/robotics task with the converted Codex skill references."
+  default_prompt: "Use $ros1-development to handle this ROS/robotics task with the converted Codex skill playbook."
