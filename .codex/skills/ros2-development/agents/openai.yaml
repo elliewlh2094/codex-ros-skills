@@ -1,0 +1,4 @@
+interface:
+  display_name: "ROS2 Development"
+  short_description: "Use ROS2 best practices for packages, nodes, launch, QoS, messages, and colcon workflows."
+  default_prompt: "Use $ros2-development to handle this ROS/robotics task with the converted Codex skill references."

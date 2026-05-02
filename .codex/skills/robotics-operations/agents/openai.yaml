@@ -1,0 +1,4 @@
+interface:
+  display_name: "Robotics Operations"
+  short_description: "Run ROS2 robot systems in production with bringup, systemd, Docker, devices, and web bridges."
+  default_prompt: "Use $robotics-operations to handle this ROS/robotics task with the converted Codex skill references."

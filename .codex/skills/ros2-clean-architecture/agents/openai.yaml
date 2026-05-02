@@ -1,0 +1,4 @@
+interface:
+  display_name: "ROS2 Clean Architecture"
+  short_description: "Build ROS2 systems with domain, application, and infrastructure layer separation."
+  default_prompt: "Use $ros2-clean-architecture to handle this ROS/robotics task with the converted Codex skill references."

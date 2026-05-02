@@ -1,0 +1,4 @@
+interface:
+  display_name: "Robotics Perception"
+  short_description: "Build and debug robot perception pipelines, sensors, calibration, point clouds, and vision systems."
+  default_prompt: "Use $robotics-perception to handle this ROS/robotics task with the converted Codex skill references."
